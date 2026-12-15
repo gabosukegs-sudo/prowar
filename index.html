@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROWAR - Custom Cases & Ingeniería de Protección</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="img/logo-prowar.png">
+</head>
+<body>
+
+    <!-- BARRA DE PROGRESO DE SCROLL -->
+    <div class="scroll-progress-track" aria-hidden="true">
+        <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+    </div>
+
+    <!-- PANTALLA DE CARGA INICIAL (ARRANQUE DEL SISTEMA) -->
+    <div id="introLoader" class="intro-loader">
+        <div class="loader-grid-bg" aria-hidden="true"></div>
+        <div class="loader-content">
+            <div class="loader-logo-wrapper">
+                <img src="img/logo-prowar.png" alt="PROWAR Logo" class="loader-real-logo">
+                <svg class="loader-svg" viewBox="0 0 350 70" width="100%">
+                    <text x="50%" y="60%" text-anchor="middle" class="loader-text-outline">PROWAR</text>
+                    <text x="50%" y="60%" text-anchor="middle" class="loader-text-fill">PROWAR</text>
+                </svg>
+            </div>
+            <p class="loader-subtitle">CUSTOM CASES &amp; PRECISION CNC FOAM</p>
+            <div class="loader-bar-track">
+                <div class="loader-bar-fill"></div>
+            </div>
+            <button type="button" id="skipIntroBtn" class="loader-skip-btn">Saltar intro →</button>
+        </div>
+    </div>
+
+    <!-- CABECERA CON PRE-HEADER TÉCNICO + HUD FLOTANTE -->
+    <header class="site-header" id="siteHeader">
+        <div class="pre-header">
+            <div class="pre-header-container">
+                <div class="pre-header-items">
+                    <span><i class="dot-live"></i> Taller CNC · CDMX</span>
+                    <span class="hide-mobile">Envíos asegurados a todo México</span>
+                    <span class="hide-mobile">Facturación CFDI 4.0</span>
+                </div>
+                <div class="pre-header-contact">
+                    <span>Asesoría directa: <strong>55 0000 0000</strong></span>
+                </div>
+            </div>
+        </div>
+        <div class="header-container">
+            <a href="#inicio" class="logo-brand">
+                <img src="img/logo-prowar.png" alt="PROWAR" class="header-real-logo">
+                <div class="logo-text-group">
+                    <h1>PRO<strong>WAR</strong></h1>
+                    <span class="logo-subtag">CNC PROTECTION LAB</span>
+                </div>
+            </a>
+
+            <nav class="main-nav" id="mainNav">
+                <a href="#modelos">Catálogo</a>
+                <a href="#comparador">Antes / Después</a>
+                <a href="#proceso">Proceso CNC</a>
+                <a href="#contacto" class="btn-nav-cotizar">Cotizar Ahora →</a>
+            </nav>
+
+            <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- SECCIÓN PRINCIPAL / HERO TECNOLÓGICO -->
+    <section id="inicio" class="hero-section">
+        <!-- Carrusel de fondo (Combinando tus imágenes locales + temporales de alta resolución) -->
+        <div class="hero-bg-slider">
+            <div class="hero-bg-slide active" style="background-image: url('img/slide1.jpg')"></div>
+            <div class="hero-bg-slide" style="background-image: url('img/slide2.png')"></div>
+            <div class="hero-bg-slide" style="background-image: url('https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1600&q=80')"></div>
+            <div class="hero-bg-slide" style="background-image: url('img/source16.jpg')"></div>
+            <div class="hero-bg-slide" style="background-image: url('https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=1600&q=80')"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-blueprint-grid" aria-hidden="true"></div>
+        <div class="hero-glow" aria-hidden="true"></div>
+
+        <div class="hero-content-wrapper">
+            <div class="badge-tag">
+                <span class="badge-pulse"></span>
+                INGENIERÍA DE PROTECCIÓN CNC · TOLERANCIA ±0.2 MM
+            </div>
+            <h1>Protege tu equipo a la <span>medida exacta</span></h1>
+            <p>Cases de uso rudo con espuma troquelada por CNC de alta precisión para fotografía, drones, audio profesional, instrumental médico e industria crítica.</p>
+            
+            <div class="hero-buttons">
+                <a href="#contacto" class="btn-primary">Iniciar Cotización →</a>
+                <a href="#modelos" class="btn-secondary">Explorar Catálogo</a>
+            </div>
+
+            <!-- Telemetría / Métricas rápidas -->
+            <div class="hero-telemetry">
+                <div class="telemetry-item">
+                    <span class="telemetry-value">+500</span>
+                    <span class="telemetry-label">Interiores CNC</span>
+                </div>
+                <div class="telemetry-divider"></div>
+                <div class="telemetry-item">
+                    <span class="telemetry-value">IP67</span>
+                    <span class="telemetry-label">Grado Hermético</span>
+                </div>
+                <div class="telemetry-divider"></div>
+                <div class="telemetry-item">
+                    <span class="telemetry-value">48–72h</span>
+                    <span class="telemetry-label">Fabricación Express</span>
+                </div>
+                <div class="telemetry-divider"></div>
+                <div class="telemetry-item">
+                    <span class="telemetry-value">CFDI 4.0</span>
+                    <span class="telemetry-label">Empresas y Gob.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MARQUEE TECNOLÓGICO -->
+    <div class="tech-marquee" aria-label="Capacidades de PROWAR">
+        <div class="marquee-track">
+            <span>CORTE CNC DE PRECISIÓN</span>
+            <span class="marquee-sep">◆</span>
+            <span>ESPUMA ALTA DENSIDAD</span>
+            <span class="marquee-sep">◆</span>
+            <span>PROTECCIÓN IP67 CONTRA AGUA Y POLVO</span>
+            <span class="marquee-sep">◆</span>
+            <span>FACTURACIÓN CFDI 4.0</span>
+            <span class="marquee-sep">◆</span>
+            <span>DISEÑO CAD A LA MEDIDA</span>
+            <span class="marquee-sep">◆</span>
+            <span>ENVÍOS A TODO MÉXICO</span>
+            <span class="marquee-sep">◆</span>
+            <!-- Duplicado para bucle infinito fluido -->
+            <span>CORTE CNC DE PRECISIÓN</span>
+            <span class="marquee-sep">◆</span>
+            <span>ESPUMA ALTA DENSIDAD</span>
+            <span class="marquee-sep">◆</span>
+            <span>PROTECCIÓN IP67 CONTRA AGUA Y POLVO</span>
+            <span class="marquee-sep">◆</span>
+            <span>FACTURACIÓN CFDI 4.0</span>
+            <span class="marquee-sep">◆</span>
+            <span>DISEÑO CAD A LA MEDIDA</span>
+            <span class="marquee-sep">◆</span>
+            <span>ENVÍOS A TODO MÉXICO</span>
+            <span class="marquee-sep">◆</span>
+        </div>
+    </div>
+
+    <!-- TIRA DE CONFIANZA (4 PILARES) -->
+    <section class="trust-pillars-section">
+        <div class="container">
+            <div class="trust-pillars-grid">
+                <div class="trust-pillar-card">
+                    <span class="pillar-num">01</span>
+                    <div>
+                        <h3>Foam CNC Propio</h3>
+                        <p>Corte milimétrico sin holguras ni espuma desmoronable.</p>
+                    </div>
+                </div>
+                <div class="trust-pillar-card">
+                    <span class="pillar-num">02</span>
+                    <div>
+                        <h3>Resistencia Extrema</h3>
+                        <p>Polímero de alto impacto sellado contra agua, polvo y golpes.</p>
+                    </div>
+                </div>
+                <div class="trust-pillar-card">
+                    <span class="pillar-num">03</span>
+                    <div>
+                        <h3>Envío Nacional</h3>
+                        <p>Entregas aseguradas a los 32 estados o recolección en CDMX.</p>
+                    </div>
+                </div>
+                <div class="trust-pillar-card">
+                    <span class="pillar-num">04</span>
+                    <div>
+                        <h3>CFDI 4.0 y Proyectos</h3>
+                        <p>Atención a productoras, flotillas, industria y licitaciones.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SELECTORES DE APLICACIÓN (4 TARJETAS GRANDES CON DESFILE DE PRODUCTOS) -->
+    <section class="applications-section">
+        <div class="container">
+            <span class="section-eyebrow">APLICACIONES POR SECTOR</span>
+            <h2>¿Qué necesitas proteger?</h2>
+            <p class="section-subtitle">Cada industria exige tolerancias y densidades distintas. Mira ejemplos reales de equipos que resguardamos.</p>
+            
+            <div class="app-grid">
+                <!-- 1. Cámara, Cine y Audio -->
+                <article class="app-card" data-carousel-delay="0">
+                    <div class="app-card-media">
+                        <img src="img/producto1.jpg" class="app-slide active" alt="Case para cámara y ópticas">
+                        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=85" class="app-slide" alt="Cuerpo de cámara profesional">
+                        <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=900&q=85" class="app-slide" alt="Equipo de audio y producción">
+                        <div class="app-media-scrim"></div>
+                        <div class="app-slide-dots" aria-hidden="true">
+                            <span class="dot active"></span><span class="dot"></span><span class="dot"></span>
+                        </div>
+                    </div>
+                    <div class="app-card-body">
+                        <span class="app-tag">PRODUCCIÓN Y AUDIOVISUAL</span>
+                        <h3>Cámara, Cine y Audio</h3>
+                        <p>Cuerpos de cine, lentes prime, monitores, micrófonos inalámbricos y consolas portátiles libres de vibración.</p>
+                        <a href="#contacto" class="app-link">Cotizar interior para equipo →</a>
+                    </div>
+                </article>
+
+                <!-- 2. Drones y Aéreos -->
+                <article class="app-card" data-carousel-delay="900">
+                    <div class="app-card-media">
+                        <img src="img/source16.jpg" class="app-slide active" alt="Case CNC para dron">
+                        <img src="https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=900&q=85" class="app-slide" alt="Dron profesional en operación">
+                        <img src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=900&q=85" class="app-slide" alt="Dron y control aéreo">
+                        <div class="app-media-scrim"></div>
+                        <div class="app-slide-dots" aria-hidden="true">
+                            <span class="dot active"></span><span class="dot"></span><span class="dot"></span>
+                        </div>
+                    </div>
+                    <div class="app-card-body">
+                        <span class="app-tag">OPERACIÓN AÉREA Y FOTOGRAMETRÍA</span>
+                        <h3>Drones y Aéreos</h3>
+                        <p>Aeronaves listas para despegar sin desmontar hélices, con compartimentos exactos para baterías LiPo y radios.</p>
+                        <a href="#contacto" class="app-link">Cotizar interior para dron →</a>
+                    </div>
+                </article>
+
+                <!-- 3. Equipo Médico y Lab -->
+                <article class="app-card" data-carousel-delay="1800">
+                    <div class="app-card-media">
+                        <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=900&q=85" class="app-slide active" alt="Instrumental de laboratorio y diagnóstico">
+                        <img src="https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=900&q=85" class="app-slide" alt="Equipo óptico y médico de precisión">
+                        <img src="img/producto3.jpg" class="app-slide" alt="Case hermético para equipo delicado">
+                        <div class="app-media-scrim"></div>
+                        <div class="app-slide-dots" aria-hidden="true">
+                            <span class="dot active"></span><span class="dot"></span><span class="dot"></span>
+                        </div>
+                    </div>
+                    <div class="app-card-body">
+                        <span class="app-tag">SALUD Y METROLOGÍA</span>
+                        <h3>Equipo Médico y Lab</h3>
+                        <p>Endoscopios, ultrasonidos portátiles, sensores calibrados y kits quirúrgicos con espuma de celda cerrada lavable.</p>
+                        <a href="#contacto" class="app-link">Cotizar interior médico →</a>
+                    </div>
+                </article>
+
+                <!-- 4. Industria y Táctico -->
+                <article class="app-card" data-carousel-delay="2700">
+                    <div class="app-card-media">
+                        <img src="img/case-bg-1.jpg" class="app-slide active" alt="Case de uso rudo industrial">
+                        <img src="img/producto5.jpg" class="app-slide" alt="Maletín técnico de alta resistencia">
+                        <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=900&q=85" class="app-slide" alt="Instrumentación y herramienta industrial">
+                        <div class="app-media-scrim"></div>
+                        <div class="app-slide-dots" aria-hidden="true">
+                            <span class="dot active"></span><span class="dot"></span><span class="dot"></span>
+                        </div>
+                    </div>
+                    <div class="app-card-body">
+                        <span class="app-tag">INGENIERÍA, CAMPO Y SEGURIDAD</span>
+                        <h3>Industria y Táctico</h3>
+                        <p>Herramienta pesada, analizadores de red, equipo topográfico y resguardo táctico diseñado para trabajo rudo.</p>
+                        <a href="#contacto" class="app-link">Cotizar proyecto industrial →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPARADOR TÉCNICO AVANZADO (MATRIZ + SLIDER + SHADOW-BOARD) -->
+    <section id="comparador" class="comparison-section">
+        <div class="container">
+            <div class="comparison-header">
+                <span class="section-eyebrow">◆ INGENIERÍA INTERIOR CNC</span>
+                <h2>La Diferencia de un Diseño a la Medida</h2>
+                <p class="section-subtitle">La espuma pre-cortada genérica se desgarra y deja holguras. Nuestro corte CNC de alta densidad abraza cada pieza con precisión milimétrica.</p>
+            </div>
+
+            <div class="comparison-grid">
+                <!-- COLUMNA IZQUIERDA: Matriz Comparativa + CTA -->
+                <div class="comparison-left">
+                    <span class="matrix-label">ANÁLISIS COMPARATIVO DE RENDIMIENTO</span>
+                    
+                    <div class="comparison-table-wrapper">
+                        <table class="comparison-table">
+                            <thead>
+                                <tr>
+                                    <th>VARIABLE</th>
+                                    <th>ESPUMA GENÉRICA<br><small>(PICK &amp; PLUCK)</small></th>
+                                    <th class="col-prowar">CORTE CNC PROWAR</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="var-name">Ajuste interno</td>
+                                    <td class="val-generic">Holguras y vibración <span class="icon-x">✕</span></td>
+                                    <td class="val-prowar">±0.2 mm (Ajuste milimétrico) <span class="icon-check">✓</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="var-name">Durabilidad</td>
+                                    <td class="val-generic">Se desgarra en meses <span class="icon-x">✕</span></td>
+                                    <td class="val-prowar">Años de vida útil (alta densidad) <span class="icon-check">✓</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="var-name">Impermeabilidad</td>
+                                    <td class="val-generic">Absorbe humedad y polvo <span class="icon-x">✕</span></td>
+                                    <td class="val-prowar">Celda cerrada 100% impermeable <span class="icon-check">✓</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="var-name">Control de equipo</td>
+                                    <td class="val-generic">Piezas perdidas sin notar <span class="icon-x">✕</span></td>
+                                    <td class="val-prowar">Fondo bicolor (detección en 1 seg) <span class="icon-check">✓</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <a href="#contacto" class="btn-comp-cta js-select-serie" data-serie="Diseño Interior CNC a la Medida">
+                        Diseñar mi interior a la medida →
+                    </a>
+                    <p class="comp-cta-note">✓ Asesoría directa y modelado CAD 3D incluido</p>
+                </div>
+
+                <!-- COLUMNA DERECHA: Tabs + Slider + Shadow-Board + Telemetría -->
+                <div class="comparison-right">
+                    <!-- Pestañas de categoría -->
+                    <div class="comp-tabs" role="tablist" aria-label="Ejemplos de corte CNC">
+                        <button type="button" class="comp-tab active" data-comp="camara" role="tab" aria-selected="true">Cámara y Cine</button>
+                        <button type="button" class="comp-tab" data-comp="drones" role="tab" aria-selected="false">Drones</button>
+                        <button type="button" class="comp-tab" data-comp="industrial" role="tab" aria-selected="false">Industrial</button>
+                    </div>
+
+                    <!-- Contenedor del Comparador Interactivo -->
+                    <div class="comparison-container" id="comparisonContainer">
+                        <!-- Imagen DESPUÉS (Base, lado derecho) -->
+                        <img src="img/comp-camara-despues.jpg" class="comparison-img after-base" id="compAfterImg" alt="Interior con corte CNC PROWAR a la medida" loading="lazy">
+                        
+                        <!-- Imagen ANTES (Superpuesta, recortada por clip-path, lado izquierdo) -->
+                        <img src="img/comp-camara-antes.jpg" class="comparison-img before-overlay" id="compBeforeImg" alt="Espuma genérica pre-cortada" loading="lazy">
+
+                        <span class="comparison-label label-before">ANTES · Espuma Genérica</span>
+                        <span class="comparison-label label-after" id="labelAfterBadge">DESPUÉS · CNC PROWAR</span>
+
+                        <div class="comparison-divider" id="comparisonDivider" aria-hidden="true">
+                            <span class="comparison-handle">⇄</span>
+                            <span class="drag-hint">ARRÁSTRAME</span>
+                        </div>
+
+                        <input type="range" min="0" max="100" value="50" class="slider-range" id="sliderRange" aria-label="Deslizar para comparar antes y después">
+                    </div>
+
+                    <!-- Selector de Fondo Bicolor (Shadow-Board) -->
+                    <div class="shadowboard-bar">
+                        <div class="shadowboard-top">
+                            <span class="sb-title">SISTEMA SHADOW-BOARD · COLOR DE FONDO</span>
+                        </div>
+                        <div class="shadowboard-controls">
+                            <div class="sb-colors" role="group" aria-label="Color de fondo de espuma">
+                                <button type="button" class="sb-color-btn active" data-color="#CDDD5C" data-name="Verde Lima">
+                                    <span class="swatch" style="background:#CDDD5C;"></span> Verde Lima
+                                </button>
+                                <button type="button" class="sb-color-btn" data-color="#EF4444" data-name="Rojo">
+                                    <span class="swatch" style="background:#EF4444;"></span> Rojo
+                                </button>
+                                <button type="button" class="sb-color-btn" data-color="#FACC15" data-name="Amarillo">
+                                    <span class="swatch" style="background:#FACC15;"></span> Amarillo
+                                </button>
+                                <button type="button" class="sb-color-btn" data-color="#475569" data-name="Negro">
+                                    <span class="swatch" style="background:#334155;"></span> Negro
+                                </button>
+                            </div>
+                            <p class="sb-note">Detecta en 1 segundo si falta una pieza en tu kit.</p>
+                        </div>
+                    </div>
+
+                    <!-- Barra de Telemetría Dinámica -->
+                    <div class="comp-telemetry-bar" id="compTelemetry">
+                        <span><strong>DENSIDAD:</strong> <em id="telDensidad">35 kg/m³</em></span>
+                        <span class="tel-sep">|</span>
+                        <span><strong>TOLERANCIA:</strong> <em id="telTolerancia">±0.2 mm</em></span>
+                        <span class="tel-sep">|</span>
+                        <span><strong>ACABADO:</strong> <em id="telAcabado">Bicolor de alto contraste</em></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ANIMACIÓN INTERACTIVA: DRON VOLANDO HACIA EL CASE CNC -->
+    <section id="simulacion-cnc" class="drone-stage-section">
+        <div class="container">
+            <div class="drone-stage-header">
+                <div>
+                    <span class="section-eyebrow">SIMULACIÓN DE ENCAJE MILIMÉTRICO</span>
+                    <h2>Del Vuelo Directo al Resguardo Exacto</h2>
+                </div>
+                <div class="drone-stage-controls">
+                    <span class="stage-status" id="droneStageStatus">ESTADO: EN ESPERA</span>
+                    <button type="button" class="btn-replay-drone" id="replayDroneBtn">↻ Repetir secuencia</button>
+                </div>
+            </div>
+
+            <div class="drone-stage-canvas" id="droneStageCanvas">
+                <div class="stage-floor-grid" aria-hidden="true"></div>
+                <div class="stage-spotlight" aria-hidden="true"></div>
+
+                <!-- Caja / Case PROWAR en perspectiva -->
+                <div class="prowar-case-rig">
+                    <!-- Tapa articulada -->
+                    <div class="case-lid">
+                        <div class="case-lid-ribs"></div>
+                        <span class="case-lid-brand">PROWAR</span>
+                    </div>
+
+                    <!-- Base del case con interior CNC -->
+                    <div class="case-base">
+                        <div class="case-foam-bed">
+                            <!-- Cavidad CNC con silueta de dron -->
+                            <div class="foam-cavity">
+                                <div class="cavity-glow"></div>
+                                <span class="cavity-crosshair" aria-hidden="true"></span>
+                            </div>
+                        </div>
+                        <div class="case-latches">
+                            <span></span><span></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dron animado -->
+                <div class="flying-drone" id="flyingDrone" aria-hidden="true">
+                    <div class="drone-shadow"></div>
+                    <svg class="drone-svg" viewBox="0 0 180 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Brazos -->
+                        <path d="M42 32 L138 88 M138 32 L42 88" stroke="#2d3631" stroke-width="7" stroke-linecap="round"/>
+                        <path d="M42 32 L138 88 M138 32 L42 88" stroke="#526059" stroke-width="2" stroke-linecap="round"/>
+                        <!-- Rotores con desenfoque -->
+                        <g class="rotor rotor-1">
+                            <circle cx="38" cy="30" r="22" fill="rgba(205,221,92,0.08)" stroke="rgba(255,255,255,0.22)" stroke-width="1.2" stroke-dasharray="10 6"/>
+                            <circle cx="38" cy="30" r="4" fill="#cddd5c"/>
+                        </g>
+                        <g class="rotor rotor-2">
+                            <circle cx="142" cy="30" r="22" fill="rgba(205,221,92,0.08)" stroke="rgba(255,255,255,0.22)" stroke-width="1.2" stroke-dasharray="10 6"/>
+                            <circle cx="142" cy="30" r="4" fill="#cddd5c"/>
+                        </g>
+                        <g class="rotor rotor-3">
+                            <circle cx="38" cy="90" r="22" fill="rgba(205,221,92,0.08)" stroke="rgba(255,255,255,0.22)" stroke-width="1.2" stroke-dasharray="10 6"/>
+                            <circle cx="38" cy="90" r="4" fill="#cddd5c"/>
+                        </g>
+                        <g class="rotor rotor-4">
+                            <circle cx="142" cy="90" r="22" fill="rgba(205,221,92,0.08)" stroke="rgba(255,255,255,0.22)" stroke-width="1.2" stroke-dasharray="10 6"/>
+                            <circle cx="142" cy="90" r="4" fill="#cddd5c"/>
+                        </g>
+                        <!-- Fuselaje central -->
+                        <rect x="70" y="38" width="40" height="44" rx="10" fill="#181e1b" stroke="#64748b" stroke-width="2"/>
+                        <rect x="78" y="46" width="24" height="22" rx="5" fill="#0d110f" stroke="#334155" stroke-width="1.2"/>
+                        <!-- Gimbal / Cámara frontal + LED -->
+                        <circle cx="90" cy="83" r="6" fill="#0f172a" stroke="#94a3b8" stroke-width="1.5"/>
+                        <circle cx="90" cy="83" r="2.5" fill="#cddd5c"/>
+                        <circle cx="90" cy="42" r="2.2" fill="#22c55e"/>
+                    </svg>
+                </div>
+
+                <!-- Etiqueta flotante de encaje -->
+                <div class="fit-badge">TOLERANCIA ±0.2 MM · ENCAJE CONFIRMADO</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATÁLOGO TÉCNICO INTERACTIVO: SERIES Y MODELOS DESTACADOS -->
+    <section id="modelos" class="catalog-section">
+        <div class="container">
+            <!-- Encabezado con Ceja Técnica, Título y Filtros -->
+            <div class="catalog-header">
+                <div class="catalog-title-group">
+                    <span class="section-eyebrow">◆ CATÁLOGO TÉCNICO</span>
+                    <h2>Series y Modelos Destacados</h2>
+                    <p class="section-subtitle">Filtra por tipo de operación y cotiza con interior CNC a la medida.</p>
+                </div>
+                
+                <!-- Botones de Filtrado Interactivo -->
+                <div class="catalog-filters" role="group" aria-label="Filtrar series de cases">
+                    <button type="button" class="filter-btn active" data-filter="all">Todas</button>
+                    <button type="button" class="filter-btn" data-filter="cabina">✈ Apto Cabina</button>
+                    <button type="button" class="filter-btn" data-filter="rudo">🛡 Uso Rudo IP67</button>
+                    <button type="button" class="filter-btn" data-filter="ligero">⚡ Ultraligero</button>
+                </div>
+            </div>
+
+            <!-- Grid de 3 Tarjetas -->
+            <div class="catalog-grid" id="catalogGrid">
+                
+                <!-- TARJETA 1: SERIE PROTECTOR -->
+                <article class="catalog-card" data-category="rudo">
+                    <div class="card-img-wrapper">
+                        <span class="card-badge badge-ip">IP67 · HERMÉTICO</span>
+                        <img src="img/serie-protector-camara.jpg" alt="Serie Protector para cámara fotográfica con foam CNC verde lima" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-tag">GRADO MILITAR</span>
+                        <h3>Serie Protector</h3>
+                        <p class="card-desc">Resistencia extrema a impactos, inmersión, polvo y cambios bruscos de presión.</p>
+                        
+                        <ul class="card-specs">
+                            <li><strong>Ideal para:</strong> Industria, táctico, óptica pesada</li>
+                            <li><strong>Cierre:</strong> Doble paso + válvula de presión</li>
+                            <li><strong>Interior:</strong> Foam CNC alta densidad / bicolor</li>
+                        </ul>
+                        
+                        <a href="#contacto" class="btn-card js-select-serie" data-serie="Serie Protector (Uso Rudo)">
+                            Cotizar con CNC →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- TARJETA 2: SERIE AIR -->
+                <article class="catalog-card" data-category="cabina ligero">
+                    <div class="card-img-wrapper">
+                        <span class="card-badge badge-cabina">✈ APTO CABINA</span>
+                        <img src="img/serie-air-guitarra.jpg" alt="Serie Air para guitarra eléctrica con foam CNC azul cobalto" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-tag">ULTRALIGERA · -40% PESO</span>
+                        <h3>Serie Air</h3>
+                        <p class="card-desc">Polímero HPX² superligero diseñado para viajar en avión sin sacrificar rigidez.</p>
+                        
+                        <ul class="card-specs">
+                            <li><strong>Ideal para:</strong> Cámaras de cine, drones, audio</li>
+                            <li><strong>Ventaja:</strong> Cumple medidas de equipaje de mano</li>
+                            <li><strong>Interior:</strong> Foam CNC de celda cerrada</li>
+                        </ul>
+                        
+                        <a href="#contacto" class="btn-card js-select-serie" data-serie="Serie Air (Ultraligera / Cabina)">
+                            Cotizar con CNC →
+                        </a>
+                    </div>
+                </article>
+
+                <!-- TARJETA 3: SERIE STORM -->
+                <article class="catalog-card" data-category="rudo">
+                    <div class="card-img-wrapper">
+                        <span class="card-badge badge-storm">APERTURA RÁPIDA</span>
+                        <img src="img/serie-storm-dron.jpg" alt="Serie Storm para dron con foam CNC naranja seguridad" loading="lazy">
+                    </div>
+                    <div class="card-body">
+                        <span class="card-tag">OPERACIÓN RÁPIDA</span>
+                        <h3>Serie Storm</h3>
+                        <p class="card-desc">Broches especiales Press & Pull que abren con un dedo pero resisten caídas fuertes.</p>
+                        
+                        <ul class="card-specs">
+                            <li><strong>Ideal para:</strong> Equipo médico, campo, emergencias</li>
+                            <li><strong>Cierre:</strong> Broches suaves Press & Pull</li>
+                            <li><strong>Interior:</strong> Foam CNC lavable / antiestático</li>
+                        </ul>
+                        
+                        <a href="#contacto" class="btn-card js-select-serie" data-serie="Serie Storm (Operación Rápida)">
+                            Cotizar con CNC →
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Barra Inferior de Venta Cruzada (Upsell) -->
+            <div class="catalog-upsell-bar">
+                <div class="upsell-text">
+                    <h4>¿Ya tienes tu propio case (Pelican, Nanuk o genérico)?</h4>
+                    <p>También fabricamos solo el interior de espuma CNC a la medida exacta de tu maletín.</p>
+                </div>
+                <a href="#contacto" class="btn-upsell js-select-serie" data-serie="Solo Interior CNC (Ya tengo case)">
+                    Cotizar solo espuma →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROCESO DE PERSONALIZACIÓN (LÍNEA DE TIEMPO 4 PASOS) -->
+    <section id="proceso" class="process-section">
+        <div class="container">
+            <div class="process-header">
+                <span class="section-eyebrow">◆ METODOLOGÍA DE INGENIERÍA</span>
+                <h2>El Proceso de Personalización</h2>
+                <p class="section-subtitle">Del levantamiento técnico a tu equipo listo para operar, con aprobación previa al corte.</p>
+            </div>
+
+            <!-- Línea de tiempo de 4 pasos -->
+            <div class="process-timeline">
+                <!-- Línea conectora horizontal (escritorio) -->
+                <div class="timeline-connector" aria-hidden="true"></div>
+
+                <!-- PASO 01 -->
+                <div class="process-step-wrapper">
+                    <div class="step-node"><span>01</span></div>
+                    <article class="process-card">
+                        <span class="step-time-pill">⏱ 15 min</span>
+                        <h3>Levantamiento</h3>
+                        <p>Envías modelos exactos, foto con medidas o traes tu equipo al taller en CDMX.</p>
+                        <div class="step-deliverable">✓ Diagnóstico inicial</div>
+                    </article>
+                </div>
+
+                <!-- PASO 02 (Destacado) -->
+                <div class="process-step-wrapper">
+                    <div class="step-node step-node-highlight"><span>02</span></div>
+                    <article class="process-card process-card-highlight">
+                        <span class="step-time-pill pill-lime">⏱ 24 horas</span>
+                        <h3>Diseño</h3>
+                        <p>Creamos el plano milimétrico (±0.2 mm) y te enviamos un preview visual antes de cortar.</p>
+                        <div class="step-deliverable">✓ Plano CAD para visto bueno</div>
+                    </article>
+                </div>
+
+                <!-- PASO 03 -->
+                <div class="process-step-wrapper">
+                    <div class="step-node"><span>03</span></div>
+                    <article class="process-card">
+                        <span class="step-time-pill">⏱ 48–72 horas</span>
+                        <h3>Corte</h3>
+                        <p>Maquinado CNC en espuma de celda cerrada o bicolor con ajuste exacto en el case.</p>
+                        <div class="step-deliverable">✓ Control de tolerancia</div>
+                    </article>
+                </div>
+
+                <!-- PASO 04 -->
+                <div class="process-step-wrapper">
+                    <div class="step-node"><span>04</span></div>
+                    <article class="process-card">
+                        <span class="step-time-pill">CDMX / Nacional</span>
+                        <h3>Entrega</h3>
+                        <p>Recolección en taller o envío asegurado a todo México con facturación CFDI 4.0.</p>
+                        <div class="step-deliverable">✓ Envío asegurado</div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- Franja inferior: Cómo pasar medidas -->
+            <div class="measures-bar">
+                <div class="measures-header">
+                    <h4>¿Cómo nos pasas tus medidas?</h4>
+                    <p>Tres opciones sencillas según tu necesidad:</p>
+                </div>
+                <div class="measures-options">
+                    <div class="measure-item">
+                        <span class="measure-dot">◆</span>
+                        <span>Por modelo comercial (DJI, Sony, RED)</span>
+                    </div>
+                    <div class="measure-item">
+                        <span class="measure-dot">◆</span>
+                        <span>Foto cenital + cinta métrica</span>
+                    </div>
+                    <div class="measure-item">
+                        <span class="measure-dot">◆</span>
+                        <span>Visita a taller en CDMX</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORMULARIO DE COTIZACIÓN ASISTIDA -->
+    <section id="contacto" class="contact-section">
+        <div class="container-small">
+            <div class="contact-box">
+                <h2>Solicita tu Cotización Asistida</h2>
+                <p>Completa los datos y un especialista te contactará de inmediato.</p>
+                
+                <form id="cotizacionForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="nombre">Tu Nombre</label>
+                        <input type="text" id="nombre" placeholder="Ej. Carlos Mendoza" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="equipo">Tipo de Equipo</label>
+                        <input type="text" id="equipo" placeholder="Ej. Dron DJI / Lentes de cine" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="piezas">¿Cuántas piezas requieres?</label>
+                        <select id="piezas" required>
+                            <option value="">Selecciona una opción</option>
+                            <option value="1 pieza">1 pieza (Personal)</option>
+                            <option value="2 a 5 piezas">2 a 5 piezas</option>
+                            <option value="6 a 20 piezas">6 a 20 piezas</option>
+                            <option value="Más de 20">Más de 20 (Proyecto / Flotilla)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-submit">Enviar Solicitud de Cotización</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="logo-brand footer-brand">
+                    <img src="img/logo-prowar.png" alt="PROWAR" class="footer-real-logo">
+                    <h3>PRO<strong>WAR</strong></h3>
+                </div>
+                <p>Taller especializado en diseño de interiores y protección avanzada de equipo.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Ubicación y Contacto</h4>
+                <p>📍 Taller y Showroom: Ciudad de México</p>
+                <p>📞 Asesoría Técnica Directa</p>
+            </div>
+            <div class="footer-col">
+                <h4>Legal y Confianza</h4>
+                <p>Facturación CFDI 4.0</p>
+                <p>Garantía de Fabricante</p>
+                <p>Aviso de Privacidad</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 PROWAR México. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- BOTÓN WHATSAPP -->
+    <a href="https://wa.me/5500000000?text=Hola,%20quiero%20cotizar%20un%20case%20personalizado" class="whatsapp-float" target="_blank" title="Escríbenos por WhatsApp">
+        💬
+    </a>
+
+    <script src="JS/main.js"></script>
+</body>
+</html>
